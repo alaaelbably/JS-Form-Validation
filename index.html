@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Registration Form</title>
+        <link rel="stylesheet" href="index.css" />
+    </head>
+    <body>
+        <div class="container">
+            <form id="registrationForm" action="">
+                <div class="row">
+                    <div class="form-input">
+                        <label for="user-name">UserName </label>
+                        <input
+                            id="username"
+                            name="username"
+                            type="text"
+                            placeholder="Enter your name" />
+                        <p id="usernameError" class="error"></p>
+                    </div>
+
+                    <div class="form-input">
+                        <label for="password">Password</label>
+                        <input
+                            id="password"
+                            name="password"
+                            type="password"
+                            placeholder="Enter your password" />
+                        <p id="passwordError" class="error"></p>
+                    </div>
+
+                    <div class="form-input">
+                        <label for="nationalId">National ID</label>
+                        <input
+                            id="nationalId"
+                            name="nationalId"
+                            type="text"
+                            placeholder="Enter your ID" />
+                        <p id="nationalIdError" class="error"></p>
+                    </div>
+
+                    <div class="form-input">
+                        <label for="bio">Bio</label>
+                        <textarea id="bio" name="bio" placeholder="Write your bio"></textarea>
+                        <p id="bioError" class="error"></p>
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="submit">Register</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <script src="index.js"></script>
+    </body>
+</html>
